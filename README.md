@@ -1,4 +1,13 @@
-# 韵脚说唱 Rhyme Rap（Folium 社区模组）v2
+# 韵脚说唱 Rhyme Rap（Folium 社区模组）
+
+![预览：韵脚说唱在 Folia 里的运行画面——多行歌词墙，韵脚按押韵组着色，右侧 Flow 分析侧栏](preview.jpg)
+
+![version](https://img.shields.io/badge/version-2.1.3-2ea44f)
+![license](https://img.shields.io/github/license/Leaderzhangyi/folium-rhyme-rap)
+![folium](https://img.shields.io/badge/folium-1-orange)
+![tested on Folia](https://img.shields.io/badge/Folia-0.8.6-blue)
+![network requests](https://img.shields.io/badge/network%20requests-0-crimson)
+![permissions](https://img.shields.io/badge/permissions-none-success)
 
 莫奈式**多行歌词墙**的 Rap 风格动画 + 押韵精度套件 + Flow 分析侧栏。
 
